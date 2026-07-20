@@ -225,7 +225,7 @@ export function AdminPanel({ bookings, blockedDates, rentalItems, onAddBlockedDa
                       {rentalItems.map(item=>(
                         <div key={item.id} className={`flex items-center justify-between p-2.5 rounded-xl border ${innerBg}`}>
                           <div className="flex items-center gap-2.5 min-w-0">
-                            <img src={item.image} className="w-9 h-9 object-cover rounded-lg border border-[#52525B]/15 shrink-0" alt="" />
+                            <img src={item.image} loading="lazy" decoding="async" className="w-9 h-9 object-cover rounded-lg border border-[#52525B]/15 shrink-0" alt="" />
                             <div className="min-w-0">
                               <span className={`text-xs font-semibold block truncate ${headText}`}>{item.name}</span>
                               <span className="text-[9px] uppercase font-mono text-[#52525B]">₹{item.pricePerDay}/day</span>

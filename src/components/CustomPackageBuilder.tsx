@@ -76,7 +76,7 @@ export function CustomPackageBuilder({ isLight, onClose }: CustomPackageBuilderP
         initial={{ opacity: 0, scale: 0.95, y: 20 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         exit={{ opacity: 0, scale: 0.95, y: 20 }}
-        className={`relative w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-[2rem] shadow-2xl border backdrop-blur-3xl p-2 sm:p-4 ${
+        className={`relative w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-[2rem] shadow-2xl border backdrop-blur-xl p-2 sm:p-4 ${
           isLight ? "bg-white/95 border-gray-200" : "bg-black/80 border-white/10"
         }`}
       >

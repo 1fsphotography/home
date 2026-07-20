@@ -124,6 +124,8 @@ export function CameraRentals({ items, isLight, onAddToCart, onProductClick }: C
                 <img
                   src={item.image}
                   alt={item.name}
+                  loading="lazy"
+                  decoding="async"
                   className="w-[70%] sm:w-[80%] h-[70%] sm:h-[80%] object-contain group-hover:scale-110 transition-transform duration-700 ease-[0.16,1,0.3,1]"
                   referrerPolicy="no-referrer"
                 />

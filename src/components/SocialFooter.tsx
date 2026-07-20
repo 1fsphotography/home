@@ -14,7 +14,7 @@ export function SocialFooter({ isLight }: SocialFooterProps) {
     <footer
       id="contact"
       className={`relative overflow-hidden transition-colors duration-500 ${
-        isLight ? "bg-white/40 backdrop-blur-2xl border-t border-gray-200" : "bg-black/40 backdrop-blur-2xl border-t border-white/5"
+        isLight ? "bg-white/40 backdrop-blur-xl border-t border-gray-200" : "bg-black/40 backdrop-blur-xl border-t border-white/5"
       }`}
     >
       {/* Big CTA Banner */}

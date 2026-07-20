@@ -98,6 +98,8 @@ export function Lightbox({ images, initialIndex = 0, onClose }: LightboxProps) {
                 transition={{ type: "spring", stiffness: 280, damping: 28 }}
                 src={images[currentIndex]}
                 alt={`Gallery image ${currentIndex + 1}`}
+                loading="lazy"
+                decoding="async"
                 className="max-w-full max-h-[70vh] object-contain drop-shadow-[0_30px_60px_rgba(0,0,0,0.9)] rounded-2xl"
               />
             </AnimatePresence>
@@ -129,7 +131,7 @@ export function Lightbox({ images, initialIndex = 0, onClose }: LightboxProps) {
                   : "border-white/15 opacity-50 hover:opacity-90 w-8 h-8"
               }`}
             >
-              <img src={img} className="w-full h-full object-cover" alt="" />
+              <img src={img} loading="lazy" decoding="async" className="w-full h-full object-cover" alt="" />
             </motion.button>
           ))}
         </div>

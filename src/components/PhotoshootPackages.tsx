@@ -94,6 +94,8 @@ export function PhotoshootPackages({ categories, onBookPackageClick, isLight }: 
                   <img 
                     src={style.bgImage} 
                     alt={cat.name} 
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-80 group-hover:opacity-100"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
@@ -171,7 +173,7 @@ export function PhotoshootPackages({ categories, onBookPackageClick, isLight }: 
               initial={{ opacity: 0, scale: 0.95, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 20 }}
-              className={`relative w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-[2rem] md:rounded-[3rem] shadow-2xl border backdrop-blur-3xl p-5 sm:p-12 ${
+              className={`relative w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-[2rem] md:rounded-[3rem] shadow-2xl border backdrop-blur-xl p-5 sm:p-12 ${
                 isLight ? "bg-white/95 border-gray-200" : "bg-[#111]/95 border-white/10"
               }`}
             >

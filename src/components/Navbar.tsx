@@ -42,8 +42,8 @@ export function Navbar({ onAdminClick, bookingsCount, isLight, onToggleTheme }: 
 
   const pillBg = scrolled
     ? isLight
-      ? "bg-white/70 backdrop-blur-2xl border-white/40 shadow-sm"
-      : "bg-[#0a0a0a]/70 backdrop-blur-2xl border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.5)]"
+      ? "bg-white/70 backdrop-blur-xl border-white/40 shadow-sm"
+      : "bg-[#0a0a0a]/70 backdrop-blur-xl border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.5)]"
     : "bg-transparent border-transparent shadow-none backdrop-blur-none";
 
   return (
@@ -151,7 +151,7 @@ export function Navbar({ onAdminClick, bookingsCount, isLight, onToggleTheme }: 
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -10, scale: 0.97 }}
             transition={{ type: "spring", stiffness: 260, damping: 24 }}
-            className={`absolute top-[4.5rem] left-4 right-4 rounded-2xl p-2 shadow-xl border backdrop-blur-3xl md:hidden z-40 ${
+            className={`absolute top-[4.5rem] left-4 right-4 rounded-2xl p-2 shadow-xl border backdrop-blur-xl md:hidden z-40 ${
               isLight ? "bg-white/95 border-gray-200" : "bg-[#111]/95 border-white/10"
             }`}
           >

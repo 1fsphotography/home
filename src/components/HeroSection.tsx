@@ -43,7 +43,7 @@ export function HeroSection({ isLight }: HeroSectionProps) {
         <motion.div
           animate={{ x: [0, 60, 0], y: [0, -40, 0], scale: [1, 1.1, 1] }}
           transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute top-[-15%] left-[-10%] w-[55vw] h-[55vw] rounded-full blur-[100px] opacity-30"
+          className="absolute top-[-15%] left-[-10%] w-[55vw] h-[55vw] rounded-full blur-[100px] opacity-30 will-change-transform"
           style={{ background: isLight
             ? "radial-gradient(circle, #a78bfa 0%, transparent 70%)"
             : "radial-gradient(circle, var(--ori-accent) 0%, transparent 70%)" }}
@@ -51,7 +51,7 @@ export function HeroSection({ isLight }: HeroSectionProps) {
         <motion.div
           animate={{ x: [0, -40, 0], y: [0, 50, 0], scale: [1, 1.15, 1] }}
           transition={{ duration: 22, repeat: Infinity, ease: "easeInOut", delay: 3 }}
-          className="absolute bottom-[-15%] right-[-10%] w-[60vw] h-[60vw] rounded-full blur-[120px] opacity-25"
+          className="absolute bottom-[-15%] right-[-10%] w-[60vw] h-[60vw] rounded-full blur-[120px] opacity-25 will-change-transform"
           style={{ background: isLight
             ? "radial-gradient(circle, #f0abfc 0%, transparent 70%)"
             : "radial-gradient(circle, var(--ori-accent-2) 0%, transparent 70%)" }}
@@ -59,7 +59,7 @@ export function HeroSection({ isLight }: HeroSectionProps) {
         <motion.div
           animate={{ x: [0, 30, 0], y: [0, -20, 0] }}
           transition={{ duration: 14, repeat: Infinity, ease: "easeInOut", delay: 6 }}
-          className="absolute top-[40%] left-[30%] w-[30vw] h-[30vw] rounded-full blur-[80px] opacity-20"
+          className="absolute top-[40%] left-[30%] w-[30vw] h-[30vw] rounded-full blur-[80px] opacity-20 will-change-transform"
           style={{ background: isLight
             ? "radial-gradient(circle, #93c5fd 0%, transparent 70%)"
             : "radial-gradient(circle, #E2FF3D55 0%, transparent 70%)" }}
