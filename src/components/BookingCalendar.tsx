@@ -226,7 +226,7 @@ export function BookingCalendar({ selectedItem, manualBlockedDates, allBookings,
           initial={{ opacity: 0, scale: 0.95, y: 30 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.95, y: 30 }}
-          transition={{ type: "spring", stiffness: 300, damping: 25 }}
+          transition={{ type: "spring", stiffness: 120, damping: 20 }}
           className={`relative w-full max-w-3xl rounded-[2.5rem] p-5 sm:p-8 my-4 sm:my-8 shadow-2xl border backdrop-blur-xl ${
             isLight ? "bg-white/95 border-gray-200" : "bg-black/80 border-white/10"
           }`}

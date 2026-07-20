@@ -84,7 +84,7 @@ export function HeroSection({ isLight }: HeroSectionProps) {
         className="max-w-5xl w-full text-center relative z-10 flex flex-col items-center mt-16"
       >
         {/* Badge */}
-        <motion.div variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 80, damping: 18 } } }}>
+        <motion.div variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 60, damping: 20 } } }}>
           <div className={`inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border backdrop-blur-md mb-10 ${
             isLight ? "border-purple-200 bg-purple-50/80 shadow-sm" : "border-white/10 bg-white/5"
           }`}>
@@ -116,7 +116,7 @@ export function HeroSection({ isLight }: HeroSectionProps) {
 
         {/* Subtitle */}
         <motion.p
-          variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 80, damping: 20 } } }}
+          variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 60, damping: 20 } } }}
           className={`mt-8 text-base sm:text-lg max-w-xl mx-auto font-sans font-semibold leading-relaxed ${isLight ? "text-gray-700" : "text-gray-300"}`}
         >
           Professional photography storytellers & ultra-flexible camera rentals.

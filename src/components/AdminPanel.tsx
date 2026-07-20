@@ -75,7 +75,7 @@ export function AdminPanel({ bookings, blockedDates, rentalItems, onAddBlockedDa
           initial={{ opacity: 0, scale: 0.95, y: 30 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.95, y: 30 }}
-          transition={{ type: "spring", stiffness: 300, damping: 25 }}
+          transition={{ type: "spring", stiffness: 120, damping: 20 }}
           className={`relative w-full max-w-6xl rounded-[2.5rem] p-5 sm:p-8 md:p-10 my-4 sm:my-8 max-h-[92vh] overflow-y-auto shadow-2xl border ${
             isLight ? "liquid-glass-light border-gray-200" : "liquid-glass-dark border-white/10"
           }`}

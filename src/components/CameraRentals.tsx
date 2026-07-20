@@ -109,7 +109,7 @@ export function CameraRentals({ items, isLight, onAddToCart, onProductClick }: C
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.08, ease: [0.16, 1, 0.3, 1] }}
-              whileHover={{ y: -8, scale: 1.01, transition: { type: "spring", stiffness: 300, damping: 20 } }}
+              whileHover={{ y: -8, scale: 1.01, transition: { type: "spring", stiffness: 150, damping: 18 } }}
               className={`group relative rounded-[2rem] border flex flex-col overflow-hidden transition-shadow hover:shadow-2xl ${
                 isLight ? "bg-white/60 backdrop-blur-xl border-white/40 shadow-sm" : "bg-black/40 backdrop-blur-xl border-white/10"
               }`}

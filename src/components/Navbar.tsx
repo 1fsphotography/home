@@ -50,7 +50,7 @@ export function Navbar({ onAdminClick, bookingsCount, isLight, onToggleTheme }: 
     <motion.header
       initial={{ y: -80, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
-      transition={{ type: "spring", stiffness: 120, damping: 22 }}
+      transition={{ type: "spring", stiffness: 80, damping: 20 }}
       className="fixed top-0 left-0 right-0 z-50 flex justify-center px-4 pt-4"
     >
       <div className={`flex items-center justify-between py-2 rounded-2xl border w-full max-w-3xl transition-all duration-500 ${pillBg}`}>
@@ -150,7 +150,7 @@ export function Navbar({ onAdminClick, bookingsCount, isLight, onToggleTheme }: 
             initial={{ opacity: 0, y: -10, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -10, scale: 0.97 }}
-            transition={{ type: "spring", stiffness: 260, damping: 24 }}
+            transition={{ type: "spring", stiffness: 120, damping: 20 }}
             className={`absolute top-[4.5rem] left-4 right-4 rounded-2xl p-2 shadow-xl border backdrop-blur-xl md:hidden z-40 ${
               isLight ? "bg-white/95 border-gray-200" : "bg-[#111]/95 border-white/10"
             }`}

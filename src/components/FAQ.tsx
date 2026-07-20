@@ -73,8 +73,8 @@ export function FAQ({ isLight }: FAQProps) {
                 initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: idx * 0.07, layout: { type: "spring", stiffness: 300, damping: 30 } }}
-                whileHover={{ scale: 1.01, transition: { type: "spring", stiffness: 400, damping: 28 } }}
+                transition={{ duration: 0.4, delay: idx * 0.07, layout: { type: "spring", stiffness: 120, damping: 20 } }}
+                whileHover={{ scale: 1.01, transition: { type: "spring", stiffness: 150, damping: 20 } }}
                 className={`rounded-2xl border overflow-hidden transition-all duration-300 ${
                   isLight
                     ? `bg-white/60 backdrop-blur-xl border-white/40 ${isOpen ? "shadow-md" : "shadow-sm"}`

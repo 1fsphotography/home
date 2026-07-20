@@ -236,7 +236,7 @@ export default function App() {
                     initial={{ opacity: 0, y: 40, scale: 0.95 }}
                     whileInView={{ opacity: 1, y: 0, scale: 1 }}
                     viewport={{ once: true, margin: "-50px" }}
-                    transition={{ type: "spring", stiffness: 200, damping: 25, delay: Math.random() * 0.4 }}
+                    transition={{ type: "spring", stiffness: 100, damping: 20, delay: Math.random() * 0.4 }}
                     className="relative rounded-2xl overflow-hidden group cursor-pointer break-inside-avoid"
                     onClick={() => {
                       setLightboxImages(OUR_WORK_GALLERY);
@@ -317,7 +317,7 @@ export default function App() {
               initial={{ scale: 0.92, y: 24 }}
               animate={{ scale: 1, y: 0 }}
               exit={{ scale: 0.92, y: 24 }}
-              transition={{ type: "spring", stiffness: 280, damping: 24 }}
+              transition={{ type: "spring", stiffness: 120, damping: 20 }}
               className={`relative max-w-sm w-full rounded-3xl shadow-2xl overflow-hidden border ${
                 isLight ? "bg-white border-gray-200" : "bg-[#111] border-white/10"
               }`}
